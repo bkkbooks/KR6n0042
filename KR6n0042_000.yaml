@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0042/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 成唯識論疏抄
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X50/X50n0819.xml
+    old_id: X50n0819
+hash: sha256:9db440a3e8a1f9535c88f31766e06352fe61831354aeb40cdaeb1af0b16c6ed2

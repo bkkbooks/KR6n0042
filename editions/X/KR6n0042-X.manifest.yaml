@@ -1,0 +1,242 @@
+canonical_identifier: bkk:krp/KR6n0042/X/v1
+canonical_location: https://kanripo.org/bkk/KR6n0042/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 成唯識論疏抄
+  identifiers:
+    krp: KR6n0042
+    cbeta: X50n0819
+    cbeta_old_id: X50n0819
+    authorityid: CA0000460
+    json_key: X0819
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X50/X50n0819.xml
+    old_id: X50n0819
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0042_000-X.yaml, hash: 'sha256:9db440a3e8a1f9535c88f31766e06352fe61831354aeb40cdaeb1af0b16c6ed2'}
+  - {seq: 1, filename: KR6n0042_001-X.yaml, hash: 'sha256:119aa5c0d000eebba7e371bc605c2bdd3ec233e36c7ba0440a4116157aaafbce'}
+  - {seq: 2, filename: KR6n0042_002-X.yaml, hash: 'sha256:69ef07c3c60526f0499840fb3a131b1d4db70b7639adb55370975dce37f5e2cb'}
+  - {seq: 3, filename: KR6n0042_003-X.yaml, hash: 'sha256:b03a4eac886b0e30a575c3727b28202f23b82c289a429c1b112bb1129785c1ce'}
+  - {seq: 4, filename: KR6n0042_004-X.yaml, hash: 'sha256:e41a8ea2067aa39a70b1baa7d98d6250e59bc05f7f7956ea5b231c5e90e50687'}
+  - {seq: 5, filename: KR6n0042_005-X.yaml, hash: 'sha256:124ee6c5836d520159a7aa8d06b1b6ea84ca9b236eb082e376ef8601992b4b76'}
+  - {seq: 6, filename: KR6n0042_006-X.yaml, hash: 'sha256:91633a98e2321c0a9bcdccfbeff2b493454e742079f0cf9eefa95bb728cafd4a'}
+  - {seq: 7, filename: KR6n0042_007-X.yaml, hash: 'sha256:03aeeb23e50a87458c2b562284052e52299f7d0f1d014eafba369268b419a5bc'}
+  - {seq: 8, filename: KR6n0042_008-X.yaml, hash: 'sha256:28118851ec5d562abb2f3d1758504e13b0f7630be8817821e2bee339d152e376'}
+  - {seq: 9, filename: KR6n0042_009-X.yaml, hash: 'sha256:f25fde7fc9b301c60bd2dfadb134e7d14d6176d9236d3fdd7dc485c64d3bc6e2'}
+  - {seq: 11, filename: KR6n0042_011-X.yaml, hash: 'sha256:21285fd90296fd15fc2103e25e3cc798fd8a6d46da119c40975ee3adbebff905'}
+  - {seq: 12, filename: KR6n0042_012-X.yaml, hash: 'sha256:09f5916fe8d0055787875b278be6540d71c7cdddf1397f072c5a1a8b87cfcf28'}
+  - {seq: 11, filename: KR6n0042_011-X.yaml, hash: 'sha256:96c71b003000a0280c67885af3e0802aa7a9c88239a67ed5265e2c2503ea022c'}
+  - {seq: 12, filename: KR6n0042_012-X.yaml, hash: 'sha256:bf7817fa91dbba0b4e0a34cd1c56ff628c12d3336f61d5705744a8b2c068719b'}
+  - {seq: 13, filename: KR6n0042_013-X.yaml, hash: 'sha256:ca62764044500275442987e93956d095bb99b97e40573b93abca1ed1da963d3d'}
+  - {seq: 16, filename: KR6n0042_016-X.yaml, hash: 'sha256:d034a6099d1e05258aae4bd3a2da671b781cdbdccfb7710011fe24dbd8819996'}
+  - {seq: 17, filename: KR6n0042_017-X.yaml, hash: 'sha256:672ec7958833f2ba853454ebc99f88ac38d47add28cbe224e2d15cc67faa401d'}
+  - {seq: 16, filename: KR6n0042_016-X.yaml, hash: 'sha256:c49f83e3bf995dc613a53a843a8b40b15bfa89fd09fc80f2c2a19a545199bddb'}
+  - {seq: 18, filename: KR6n0042_018-X.yaml, hash: 'sha256:28d6227070d970c62e73d334f95fea4badeab25cef9fbdf0a691dbd90feea682'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0042_000-X.markers.yaml, hash: 'sha256:1a5f3984270f71ac913501b77af6154ad289c9c7c8b29684c6f8aa9eafa715d3'}
+  - {seq: 1, role: markers, filename: assets/KR6n0042_001-X.markers.yaml, hash: 'sha256:96226eecc803a667bfe05306d833b8457d806600138bcf9b0e5829759eafc98a'}
+  - {seq: 2, role: markers, filename: assets/KR6n0042_002-X.markers.yaml, hash: 'sha256:08864af93b229ec069a0217df94b0b4b988b758a6f6d00b6ba51050fa76a27a0'}
+  - {seq: 3, role: markers, filename: assets/KR6n0042_003-X.markers.yaml, hash: 'sha256:c35728587584158985e5758899b10dc689eb1f3f3c9da8a4d0b4080d6d9c4dc1'}
+  - {seq: 4, role: markers, filename: assets/KR6n0042_004-X.markers.yaml, hash: 'sha256:0dc9416472a4f105f1700c2175d09bd5a7a745be477028e0bccc5df945e3449d'}
+  - {seq: 5, role: markers, filename: assets/KR6n0042_005-X.markers.yaml, hash: 'sha256:2f6a9246d5334c91288708b2bcd14843195811169f75634964f353b1e4fbecd6'}
+  - {seq: 6, role: markers, filename: assets/KR6n0042_006-X.markers.yaml, hash: 'sha256:e3043e42c7b3997c570db60394d17e5740f82134abe09865f0cc0f85d5813a70'}
+  - {seq: 7, role: markers, filename: assets/KR6n0042_007-X.markers.yaml, hash: 'sha256:6016280b752df77fbc338b6addd319d6c2d4e57b61f6056a14246c7008e55b07'}
+  - {seq: 8, role: markers, filename: assets/KR6n0042_008-X.markers.yaml, hash: 'sha256:99c2ca3d31b63853f1cb4cc945dd81f09486e54746580ad089506d7362338183'}
+  - {seq: 9, role: markers, filename: assets/KR6n0042_009-X.markers.yaml, hash: 'sha256:dce9db38cbdf521a327d68d7b6d95187495df6967b400013ab14d1370c1e2241'}
+  - {seq: 11, role: markers, filename: assets/KR6n0042_011-X.markers.yaml, hash: 'sha256:379346c4d2dbeb123407477f7a286422847297b719779cb32eb90f4cac4fec28'}
+  - {seq: 12, role: markers, filename: assets/KR6n0042_012-X.markers.yaml, hash: 'sha256:7b30ad5622cb9a08a7e4c8930cf81439bd1825d94ebded605ccfeea4b9f1b164'}
+  - {seq: 11, role: markers, filename: assets/KR6n0042_011-X.markers.yaml, hash: 'sha256:379346c4d2dbeb123407477f7a286422847297b719779cb32eb90f4cac4fec28'}
+  - {seq: 12, role: markers, filename: assets/KR6n0042_012-X.markers.yaml, hash: 'sha256:7b30ad5622cb9a08a7e4c8930cf81439bd1825d94ebded605ccfeea4b9f1b164'}
+  - {seq: 13, role: markers, filename: assets/KR6n0042_013-X.markers.yaml, hash: 'sha256:49b9f7e8df1048cde1a1df3d845e8371df5100f28f7ffc5738c8e373050869ba'}
+  - {seq: 16, role: markers, filename: assets/KR6n0042_016-X.markers.yaml, hash: 'sha256:cc15b9ca6f6216d13a1b8446a47a8f3dfd179ae7f6996f297ced3620170367cd'}
+  - {seq: 17, role: markers, filename: assets/KR6n0042_017-X.markers.yaml, hash: 'sha256:73f0f4d8d21d212a7c1e9758a64750c5758d9f8cfd5ae123dafecf043f3a8cd7'}
+  - {seq: 16, role: markers, filename: assets/KR6n0042_016-X.markers.yaml, hash: 'sha256:cc15b9ca6f6216d13a1b8446a47a8f3dfd179ae7f6996f297ced3620170367cd'}
+  - {seq: 18, role: markers, filename: assets/KR6n0042_018-X.markers.yaml, hash: 'sha256:7b1607c9b069ce3866897cc0bc8aeb3ac182407e98cf1910979c2fc7159b3c26'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0042_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 45071
+  label: 成唯識論疏抄卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0042_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 16409
+  label: 成唯識論疏抄卷第二。
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0042_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 10305
+  label: 成唯識論疏抄卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0042_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 43307
+  label: 成唯識論疏抄卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0042_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 37142
+  label: 成唯識論疏抄卷第五釋慈恩疏第三之一
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0042_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 25158
+  label: 成唯識論疏抄卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0042_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 30857
+  label: 成唯識論疏抄卷第七。
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0042_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 11325
+  label: 成唯識論疏抄卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0042_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 23797
+  label: 成唯識論疏抄第九末釋第五疏之二
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0042_X_10a-juan-start
+    span:
+    - body
+    - 0
+    - 7095
+  label: 成唯識論疏抄第十之本
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0042_X_10b-juan-start
+    span:
+    - body
+    - 0
+    - 17612
+  label: 成唯識論疏抄卷第十之末
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0042_X_011-juan-start
+    span:
+    - body
+    - 0
+    - 30585
+  label: 成唯識論疏抄卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0042_X_012-juan-start
+    span:
+    - body
+    - 0
+    - 47471
+  label: 成唯識論疏抄卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0042_X_013-juan-start
+    span:
+    - body
+    - 0
+    - 35282
+  label: 成唯論疏泰抄卷第十三本
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6n0042_X_14a-juan-start
+    span:
+    - body
+    - 0
+    - 32207
+  label: 成唯識論疏抄卷第十四。
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6n0042_X_14b-juan-start
+    span:
+    - body
+    - 0
+    - 24304
+  label: 成唯識論疏抄卷第十四末
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6n0042_X_016-juan-start
+    span:
+    - body
+    - 0
+    - 46069
+  label: 成唯識論疏泰抄卷第十六
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6n0042_X_018-juan-start
+    span:
+    - body
+    - 0
+    - 25753
+  label: 成唯識論疏抄卷第十八。
+  type: juan
+  level: 1
+hash: sha256:55941ebaaa4c62962b3c24f2fbb03be8df8de19e8a4f344c016d926bc6252a4b
