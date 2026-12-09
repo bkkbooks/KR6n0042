@@ -6,11 +6,9 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR6n0042_X_008-0279a04, ed: X, 'n': 0279a04}
   - {type: line-break, offset: 0, content: '', id: KR6n0042_X_008-0279a05, ed: X, 'n': 0279a05}
   - {type: line-break, offset: 0, content: '', id: KR6n0042_X_008-0503b15, ed: R080, 'n': 0503b15}
-  - {type: xml-element, offset: 0, content: '', id: KR6n0042_X_008-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': author}}
   - {type: indent, offset: 2, content: 　, id: KR6n0042_X_008-bkkind1}
   - {type: indent, offset: 4, content: 　, id: KR6n0042_X_008-bkkind2}
   - {type: punctuation, offset: 5, content: 。, id: KR6n0042_X_008-bkkpn1}
-  - {type: xml-element, offset: 5, content: '', id: KR6n0042_X_008-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': author}}
   - {type: line-break, offset: 5, content: '', id: KR6n0042_X_008-0279a06, ed: X, 'n': 0279a06}
   - {type: line-break, offset: 5, content: '', id: KR6n0042_X_008-0503b16, ed: R080, 'n': 0503b16}
   - {type: xml-element, offset: 5, content: '', id: pX50p0279a0601, name: p, role: open, attrs: {'xml:id': pX50p0279a0601}}
@@ -587,8 +585,6 @@ markers:
   - {type: line-break, offset: 2143, content: '', id: KR6n0042_X_008-0506b18, ed: R080, 'n': 0506b18}
   - {type: punctuation, offset: 2148, content: ，, id: KR6n0042_X_008-bkkpn329}
   - {type: punctuation, offset: 2158, content: ；, id: KR6n0042_X_008-bkkpn330}
-  - {type: xml-element, offset: 2160, content: '', id: KR6n0042_X_008-bkkxmlele3, name: note, role: open, attrs: {place: inline}}
-  - {type: xml-element, offset: 2162, content: '', id: KR6n0042_X_008-bkkxmlele4, name: note, role: close, attrs: {place: inline}}
   - {type: line-break, offset: 2164, content: '', id: KR6n0042_X_008-0280b21, ed: X, 'n': 0280b21}
   - {type: line-break, offset: 2164, content: '', id: KR6n0042_X_008-0507a01, ed: R080, 'n': 0507a01}
   - {type: punctuation, offset: 2178, content: ，, id: KR6n0042_X_008-bkkpn331}
@@ -3125,4 +3121,4 @@ markers:
   - {type: line-break, offset: 11325, content: '', id: KR6n0042_X_008-0287b05, ed: X, 'n': 0287b05}
   - {type: line-break, offset: 11325, content: '', id: KR6n0042_X_008-0520b01, ed: R080, 'n': 0520b01}
   back: []
-hash: sha256:99c2ca3d31b63853f1cb4cc945dd81f09486e54746580ad089506d7362338183
+hash: sha256:3defc56b32442712194d29a961773041414d3f8988eb35a722c08f2b05ba20db
